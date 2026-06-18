@@ -1,0 +1,1 @@
+*{box-sizing:border-box;margin:0;padding:0}.container{background:#f4f4f4;flex-direction:column;justify-content:center;align-items:center;gap:30px;height:100vh;display:flex}h1{font-size:2rem}.clock{background:#fff;border-radius:10px;padding:20px 40px;font-size:3rem;font-weight:700;box-shadow:0 0 10px #0003}
